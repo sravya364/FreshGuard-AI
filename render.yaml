@@ -1,0 +1,48 @@
+﻿services:
+  - type: web
+    name: freshguard-backend
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    dockerCommand: sh -c "alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: PORT
+        value: "8000"
+      - key: CV_MODEL_DIR
+        value: ml/artifacts/mobilenet_v3_large_v2
+      - key: CV_CONFIDENCE_THRESHOLD
+        value: "0.75"
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://freshguard-frontend.onrender.com
+      - key: DATABASE_URL
+        fromDatabase:
+          name: freshguard-db
+          property: connectionString
+
+  - type: web
+    name: freshguard-frontend
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    rootDir: frontend
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          name: freshguard-backend
+          type: web
+          envVarKey: RENDER_EXTERNAL_URL
+
+databases:
+  - name: freshguard-db
+    databaseName: freshguard
+    user: freshguard_user
+    plan: free
+    region: singapore

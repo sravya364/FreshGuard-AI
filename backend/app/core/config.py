@@ -60,6 +60,10 @@ class Settings(BaseSettings):
     def sqlalchemy_database_uri(self) -> str:
         """Return explicit DATABASE_URL or build a PostgreSQL psycopg URI safely."""
         if self.database_url:
+            if self.database_url.startswith("postgres://"):
+                return self.database_url.replace("postgres://", "postgresql+psycopg://", 1)
+            if self.database_url.startswith("postgresql://"):
+                return self.database_url.replace("postgresql://", "postgresql+psycopg://", 1)
             return self.database_url
         return URL.create(
             drivername="postgresql+psycopg",
