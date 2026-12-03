@@ -1,0 +1,358 @@
+{
+  "unique_sha256_by_class": {
+    "banana_fresh": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "banana_spoiled": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "lemon_fresh": {
+      "raw_count": 1000,
+      "unique_sha256_count": 555,
+      "exact_duplicate_files": 445
+    },
+    "lemon_spoiled": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "lulo_fresh": {
+      "raw_count": 1000,
+      "unique_sha256_count": 558,
+      "exact_duplicate_files": 442
+    },
+    "lulo_spoiled": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "mango_fresh": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "mango_spoiled": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "orange_fresh": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "orange_spoiled": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "strawberry_fresh": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "strawberry_spoiled": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "tamarillo_fresh": {
+      "raw_count": 1000,
+      "unique_sha256_count": 682,
+      "exact_duplicate_files": 318
+    },
+    "tamarillo_spoiled": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "tomato_fresh": {
+      "raw_count": 1000,
+      "unique_sha256_count": 1000,
+      "exact_duplicate_files": 0
+    },
+    "tomato_spoiled": {
+      "raw_count": 1000,
+      "unique_sha256_count": 932,
+      "exact_duplicate_files": 68
+    }
+  },
+  "total_raw": 16000,
+  "total_unique_sha256": 14727,
+  "unverified_cross_class_pairs": [
+    {
+      "pair_number": 1,
+      "fruit": "lemon",
+      "fresh_path": "FRUIT-16K/F_Lemon/702.jpg",
+      "spoiled_path": "FRUIT-16K/S_Lemon/932.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 2,
+      "fruit": "lemon",
+      "fresh_path": "FRUIT-16K/F_Lemon/771.jpg",
+      "spoiled_path": "FRUIT-16K/S_Lemon/757.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 3,
+      "fruit": "lemon",
+      "fresh_path": "FRUIT-16K/F_Lemon/772.jpg",
+      "spoiled_path": "FRUIT-16K/S_Lemon/757.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 4,
+      "fruit": "lemon",
+      "fresh_path": "FRUIT-16K/F_Lemon/853.jpg",
+      "spoiled_path": "FRUIT-16K/S_Lemon/937.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 5,
+      "fruit": "lemon",
+      "fresh_path": "FRUIT-16K/F_Lemon/853.jpg",
+      "spoiled_path": "FRUIT-16K/S_Lemon/938.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 6,
+      "fruit": "lemon",
+      "fresh_path": "FRUIT-16K/F_Lemon/854.jpg",
+      "spoiled_path": "FRUIT-16K/S_Lemon/937.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 7,
+      "fruit": "lemon",
+      "fresh_path": "FRUIT-16K/F_Lemon/854.jpg",
+      "spoiled_path": "FRUIT-16K/S_Lemon/938.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 8,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/820.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/904.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 9,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/824.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/948.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 10,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/824.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/992.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 11,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/825.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/974.jpg",
+      "dhash_distance": 1,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 12,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/829.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/934.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 13,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/829.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/943.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 14,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/829.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/945.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 15,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/833.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/936.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 16,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/834.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/826.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 17,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/836.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/945.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 18,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/836.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/953.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 19,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/836.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/954.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 20,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/841.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/954.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 21,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/903.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/897.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 22,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/906.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/838.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 23,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/920.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/948.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 24,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/969.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/967.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 25,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/975.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/880.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 26,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/976.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/952.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 27,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/977.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/923.jpg",
+      "dhash_distance": 1,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 28,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/977.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/994.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 29,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/980.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/948.jpg",
+      "dhash_distance": 1,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 30,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/980.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/953.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 31,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/980.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/954.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 32,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/981.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/948.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    },
+    {
+      "pair_number": 33,
+      "fruit": "strawberry",
+      "fresh_path": "FRUIT-16K/F_Strawberry/998.jpg",
+      "spoiled_path": "FRUIT-16K/S_Strawberry/905.jpg",
+      "dhash_distance": 2,
+      "verification_status": "auto_detected_unverified"
+    }
+  ],
+  "contact_sheets": [
+    "d:\\FreshGuard-AI\\reports\\fruit_duplicate_audit\\lemon_cross_class_pairs_01_to_07.png",
+    "d:\\FreshGuard-AI\\reports\\fruit_duplicate_audit\\strawberry_cross_class_pairs_08_to_16.png",
+    "d:\\FreshGuard-AI\\reports\\fruit_duplicate_audit\\strawberry_cross_class_pairs_17_to_25.png",
+    "d:\\FreshGuard-AI\\reports\\fruit_duplicate_audit\\strawberry_cross_class_pairs_26_to_33.png"
+  ]
+}

@@ -1,0 +1,1 @@
+"""FreshGuard AI backend package."""

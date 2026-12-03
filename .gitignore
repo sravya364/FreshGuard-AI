@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Databases / Local Test Artifacts
+*.db
+*.sqlite3
+
+# Datasets & Model Artifacts (keep attribution & code tracked)
+data/raw/
+data/processed/
+ml/artifacts/*.pt
+ml/artifacts/*.pth
+ml/artifacts/*.onnx
+backend/uploads/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env.*
+!.env.example
+
+# Old model version - not used by the application
+ml/artifacts/mobilenet_v3_large_v1/

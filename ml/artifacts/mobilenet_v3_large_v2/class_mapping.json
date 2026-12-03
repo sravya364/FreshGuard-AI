@@ -1,0 +1,104 @@
+{
+  "index_to_class": {
+    "0": "banana_fresh",
+    "1": "banana_spoiled",
+    "2": "lemon_fresh",
+    "3": "lemon_spoiled",
+    "4": "lulo_fresh",
+    "5": "lulo_spoiled",
+    "6": "mango_fresh",
+    "7": "mango_spoiled",
+    "8": "orange_fresh",
+    "9": "orange_spoiled",
+    "10": "strawberry_fresh",
+    "11": "strawberry_spoiled",
+    "12": "tamarillo_fresh",
+    "13": "tamarillo_spoiled",
+    "14": "tomato_fresh",
+    "15": "tomato_spoiled"
+  },
+  "class_to_index": {
+    "banana_fresh": 0,
+    "banana_spoiled": 1,
+    "lemon_fresh": 2,
+    "lemon_spoiled": 3,
+    "lulo_fresh": 4,
+    "lulo_spoiled": 5,
+    "mango_fresh": 6,
+    "mango_spoiled": 7,
+    "orange_fresh": 8,
+    "orange_spoiled": 9,
+    "strawberry_fresh": 10,
+    "strawberry_spoiled": 11,
+    "tamarillo_fresh": 12,
+    "tamarillo_spoiled": 13,
+    "tomato_fresh": 14,
+    "tomato_spoiled": 15
+  },
+  "class_display_map": {
+    "banana_fresh": {
+      "fruit_category": "Banana",
+      "quality_class": "Fresh"
+    },
+    "banana_spoiled": {
+      "fruit_category": "Banana",
+      "quality_class": "Spoiled"
+    },
+    "lemon_fresh": {
+      "fruit_category": "Lemon",
+      "quality_class": "Fresh"
+    },
+    "lemon_spoiled": {
+      "fruit_category": "Lemon",
+      "quality_class": "Spoiled"
+    },
+    "lulo_fresh": {
+      "fruit_category": "Lulo",
+      "quality_class": "Fresh"
+    },
+    "lulo_spoiled": {
+      "fruit_category": "Lulo",
+      "quality_class": "Spoiled"
+    },
+    "mango_fresh": {
+      "fruit_category": "Mango",
+      "quality_class": "Fresh"
+    },
+    "mango_spoiled": {
+      "fruit_category": "Mango",
+      "quality_class": "Spoiled"
+    },
+    "orange_fresh": {
+      "fruit_category": "Orange",
+      "quality_class": "Fresh"
+    },
+    "orange_spoiled": {
+      "fruit_category": "Orange",
+      "quality_class": "Spoiled"
+    },
+    "strawberry_fresh": {
+      "fruit_category": "Strawberry",
+      "quality_class": "Fresh"
+    },
+    "strawberry_spoiled": {
+      "fruit_category": "Strawberry",
+      "quality_class": "Spoiled"
+    },
+    "tamarillo_fresh": {
+      "fruit_category": "Tamarillo",
+      "quality_class": "Fresh"
+    },
+    "tamarillo_spoiled": {
+      "fruit_category": "Tamarillo",
+      "quality_class": "Spoiled"
+    },
+    "tomato_fresh": {
+      "fruit_category": "Tomato",
+      "quality_class": "Fresh"
+    },
+    "tomato_spoiled": {
+      "fruit_category": "Tomato",
+      "quality_class": "Spoiled"
+    }
+  }
+}

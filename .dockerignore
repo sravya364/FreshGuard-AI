@@ -1,0 +1,45 @@
+# Git, IDE, and OS metadata
+.git/
+.gitignore
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment files and local secrets (never copy into images)
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Virtual environments, test caches, and local databases
+.venv/
+venv/
+ENV/
+backend/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite3
+backend/uploads/
+
+# Frontend workspace (built separately from frontend/ context)
+frontend/
+
+# Raw/processed datasets and audit reports (never copy into images)
+data/
+reports/
+
+# Test suites not needed in runtime images
+backend/tests/
+ml/tests/
+
+# Exclude all model artifacts (including legacy v1) except active v2 bundle
+ml/artifacts/*
+!ml/artifacts/mobilenet_v3_large_v2
+!ml/artifacts/mobilenet_v3_large_v2/**

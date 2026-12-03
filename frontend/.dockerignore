@@ -1,0 +1,17 @@
+# Dependencies and local build outputs
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Environment and secret files (prevent baking local frontend/.env into static bundle)
+.env
+.env.*
+
+# Logs and OS/editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
